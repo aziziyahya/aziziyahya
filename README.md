@@ -72,14 +72,8 @@ I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.T
         <a href="https://github.com/aziziyahya/PLC_ColourSortingAndCountingSystem-WithHMIAndFactoryIO">📊 Colour Sorting & Counting System</a>
       </h3>
       <p align="center">
-        <b>Automated Conveyor Cell with HMI & Digital Twin Simulation</b>
+        Siemens S7-1500 PLC &amp; WinCC KTP700 HMI automated sorting cell with Factory I/O 3D simulation, pneumatic pushers, and fault detection.
       </p>
-      <ul>
-        <li>Dual-belt conveyor cell with 3 pneumatic pusher deflectors for material classification.</li>
-        <li>Siemens S7-1500 PLC ladder program managing real-time batch counting and sequence logic.</li>
-        <li><b>WinCC RT Advanced HMI</b> interface displaying live material totals, fault indicators, and reset controls.</li>
-        <li>Full 3D industrial physics simulation integrated through <b>Factory I/O</b>.</li>
-      </ul>
       <p align="center">
         <code>Siemens PLC</code> • <code>WinCC HMI</code> • <code>Factory I/O</code> • <code>Ladder Logic</code>
       </p>
@@ -89,14 +83,8 @@ I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.T
         <a href="https://github.com/aziziyahya/PLC_MultiStationAssemblyAndSorting-WithFestoMPSAndSiemensPLC">🏭 Multi-Station Assembly & Sorting Line</a>
       </h3>
       <p align="center">
-        <b>3-Station Festo MPS Integrated Manufacturing Line</b>
+        3-station Festo MPS manufacturing line (Distributing, Joining, Sorting) integrated with Siemens S7-1500 PLC over PROFINET and hardwired safety interlocks.
       </p>
-      <ul>
-        <li>Coordinated 3-station production system: Distributing, Joining (hydraulic/pneumatic press), and Sorting.</li>
-        <li>Integrated with <b>Siemens S7-1500 PLC</b> programmed in Ladder Logic (TIA Portal V16).</li>
-        <li>Festo CTEU-PN valve terminal controlling 8 pneumatic actuators over <b>PROFINET</b>.</li>
-        <li>Zero-latency hardwired safety interlocks and dual optical/inductive workpiece discrimination.</li>
-      </ul>
       <p align="center">
         <code>Siemens S7-1500</code> • <code>TIA Portal V16</code> • <code>Festo MPS</code> • <code>PROFINET</code>
       </p>
@@ -108,15 +96,8 @@ I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.T
         <a href="https://github.com/aziziyahya/ESP32_SelfBalancingRobot">🤖 M4T-CH4: Self-Balancing Robot</a>
       </h3>
       <p align="center">
-        <b>Autonomous Two-Wheeled Inverted Pendulum Robot</b>
+        Autonomous ESP32 inverted pendulum robot running a 200 Hz FreeRTOS PID loop with MPU-6050 sensor fusion, ToF laser targeting, and Wi-Fi telemetry UI.
       </p>
-      <ul>
-        <li>Deterministic <b>200 Hz FreeRTOS PID stabilization loop</b> on dual-core ESP32.</li>
-        <li>Complementary filter (&alpha; = 0.96) fusing MPU-6050 gyro and accelerometer data.</li>
-        <li>3-state finite state machine (Search, Attack tilt thrust, and Escape boundary containment).</li>
-        <li>Millimeter-level targeting via VL53L0X ToF laser sensor and TCRT5000 IR perimeter sensing.</li>
-        <li>Dual-core asynchronous <b>Wi-Fi Web Dashboard</b> for live telemetry and over-the-air PID tuning.</li>
-      </ul>
       <p align="center">
         <code>ESP32</code> • <code>FreeRTOS</code> • <code>PID Control</code> • <code>C++</code> • <code>WebSockets</code>
       </p>
@@ -126,14 +107,8 @@ I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.T
         <a href="https://github.com/aziziyahya/PYTHON_AssignmentManagementApplication">📝 Assignment Tracker Application</a>
       </h3>
       <p align="center">
-        <b>Academic Course & Task Management Desktop GUI</b>
+        Zero-dependency Python 3 / Tkinter desktop GUI for coursework tracking with smart calendar validation, atomic JSON persistence, and CSV export.
       </p>
-      <ul>
-        <li>Desktop application built in <b>Python 3</b> using <b>Tkinter / ttk</b> with zero third-party dependencies.</li>
-        <li>Atomic <b>JSON</b> data persistence and smart calendar validation using <code>calendar.monthrange</code>.</li>
-        <li>Executive dashboard with real-time metrics, priority-sorted deadlines, and subject CRUD management.</li>
-        <li>One-click <b>CSV</b> report export via native OS file dialogs.</li>
-      </ul>
       <p align="center">
         <code>Python 3</code> • <code>Tkinter / ttk</code> • <code>JSON</code> • <code>CSV Export</code>
       </p>
