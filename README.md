@@ -10,7 +10,7 @@
 [![Status](https://img.shields.io/badge/Status-Seeking%20Internship-10b981?style=flat-square)](https://aziziyahya.github.io)
 
 <p align="center">
-  <em>Bridging hardware and software through real-time embedded control, industrial PLC automation lines, and practical software development.</em>
+  <em>Bridging hardware and software through industrial PLC automation lines, and practical software development.</em>
 </p>
 
 ---
@@ -19,10 +19,10 @@
 
 ## 📌 About Me
 
-I am **Nik Mohamad Azizi Bin Nik Yahya** (known as **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.Tech) in Industrial Electronic Automation** at **Universiti Malaysia Perlis (UniMAP)**, with a diploma background in **Information Technology (Digital Technology)**.
+I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.Tech) in Industrial Electronic Automation** at **Universiti Malaysia Perlis (UniMAP)**, with a diploma background in **Information Technology (Digital Technology)**.
 
 - 🎓 **Education:** B.Tech in Industrial Electronic Automation (UniMAP) | Diploma in Information Technology
-- 🎯 **Current Focus:** Real-time embedded systems (FreeRTOS & PID control), industrial PLC line integration (Siemens S7-1500 & Festo MPS), and desktop/web software development.
+- 🎯 **Current Focus:** Industrial PLC line integration (Siemens S7-1500 & Festo MPS), and desktop/web software development.
 - 🛠️ **Hands-on Background:** Strong hardware troubleshooting, circuit assembly, and electronic repair capabilities, combined with collaborative teamwork and customer service experience.
 - 📍 **Location:** Kota Bharu, Kelantan, Malaysia
 - 💼 **Actively Seeking:** Internship and entry-level opportunities in Industrial Automation, Embedded Systems, and Software Development.
@@ -129,13 +129,13 @@ I am **Nik Mohamad Azizi Bin Nik Yahya** (known as **Azizi Yahya**), an undergra
         <b>Academic Course & Task Management Desktop GUI</b>
       </p>
       <ul>
-        <li>Desktop application built in <b>Python</b> using <b>CustomTkinter</b> modern dark UI.</li>
-        <li>Local data persistence and relational schema design implemented in <b>SQLite</b>.</li>
-        <li>Dynamic dashboard with progress analytics, priority tagging, and automated deadline tracking.</li>
-        <li>Report generation with formatted data export to PDF and CSV formats.</li>
+        <li>Desktop application built in <b>Python 3</b> using <b>Tkinter / ttk</b> with zero third-party dependencies.</li>
+        <li>Atomic <b>JSON</b> data persistence and smart calendar validation using <code>calendar.monthrange</code>.</li>
+        <li>Executive dashboard with real-time metrics, priority-sorted deadlines, and subject CRUD management.</li>
+        <li>One-click <b>CSV</b> report export via native OS file dialogs.</li>
       </ul>
       <p align="center">
-        <code>Python 3</code> • <code>CustomTkinter</code> • <code>SQLite</code> • <code>Data Export</code>
+        <code>Python 3</code> • <code>Tkinter / ttk</code> • <code>JSON</code> • <code>CSV Export</code>
       </p>
     </td>
   </tr>
