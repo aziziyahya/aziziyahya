@@ -125,12 +125,9 @@ Visit my live portfolio website to explore interactive galleries, circuit schema
 ---
 
 ## 📈 GitHub Statistics
-
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aziziyahya&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8&bg_color=0b0f19" height="150" alt="Azizi Yahya's GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aziziyahya&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0b0f19" height="150" alt="Top Languages" />
-
+<img src="https://github-stats-extended.vercel.app/api?username=aziziyahya&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8&bg_color=0b0f19" height="150" alt="Azizi Yahya's GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aziziyahya&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0b0f19" height="150" alt="Top Languages" />
 </div>
 
 ---
