@@ -69,20 +69,19 @@ I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.T
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/aziziyahya/ESP32_SelfBalancingRobot">🤖 M4T-CH4: Self-Balancing Robot</a>
+        <a href="https://github.com/aziziyahya/PLC_ColourSortingAndCountingSystem-WithHMIAndFactoryIO">📊 Colour Sorting & Counting System</a>
       </h3>
       <p align="center">
-        <b>Autonomous Two-Wheeled Inverted Pendulum Robot</b>
+        <b>Automated Conveyor Cell with HMI & Digital Twin Simulation</b>
       </p>
       <ul>
-        <li>Deterministic <b>200 Hz FreeRTOS PID stabilization loop</b> on dual-core ESP32.</li>
-        <li>Complementary filter (&alpha; = 0.96) fusing MPU-6050 gyro and accelerometer data.</li>
-        <li>3-state finite state machine (Search, Attack tilt thrust, and Escape boundary containment).</li>
-        <li>Millimeter-level targeting via VL53L0X ToF laser sensor and TCRT5000 IR perimeter sensing.</li>
-        <li>Dual-core asynchronous <b>Wi-Fi Web Dashboard</b> for live telemetry and over-the-air PID tuning.</li>
+        <li>Dual-belt conveyor cell with 3 pneumatic pusher deflectors for material classification.</li>
+        <li>Siemens S7-1500 PLC ladder program managing real-time batch counting and sequence logic.</li>
+        <li><b>WinCC RT Advanced HMI</b> interface displaying live material totals, fault indicators, and reset controls.</li>
+        <li>Full 3D industrial physics simulation integrated through <b>Factory I/O</b>.</li>
       </ul>
       <p align="center">
-        <code>ESP32</code> • <code>FreeRTOS</code> • <code>PID Control</code> • <code>C++</code> • <code>WebSockets</code>
+        <code>Siemens PLC</code> • <code>WinCC HMI</code> • <code>Factory I/O</code> • <code>Ladder Logic</code>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -106,19 +105,20 @@ I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.T
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/aziziyahya/PLC_ColourSortingAndCountingSystem-WithHMIAndFactoryIO">📊 Colour Sorting & Counting System</a>
+        <a href="https://github.com/aziziyahya/ESP32_SelfBalancingRobot">🤖 M4T-CH4: Self-Balancing Robot</a>
       </h3>
       <p align="center">
-        <b>Automated Conveyor Cell with HMI & Digital Twin Simulation</b>
+        <b>Autonomous Two-Wheeled Inverted Pendulum Robot</b>
       </p>
       <ul>
-        <li>Dual-belt conveyor cell with 3 pneumatic pusher deflectors for material classification.</li>
-        <li>Siemens S7-1500 PLC ladder program managing real-time batch counting and sequence logic.</li>
-        <li><b>WinCC RT Advanced HMI</b> interface displaying live material totals, fault indicators, and reset controls.</li>
-        <li>Full 3D industrial physics simulation integrated through <b>Factory I/O</b>.</li>
+        <li>Deterministic <b>200 Hz FreeRTOS PID stabilization loop</b> on dual-core ESP32.</li>
+        <li>Complementary filter (&alpha; = 0.96) fusing MPU-6050 gyro and accelerometer data.</li>
+        <li>3-state finite state machine (Search, Attack tilt thrust, and Escape boundary containment).</li>
+        <li>Millimeter-level targeting via VL53L0X ToF laser sensor and TCRT5000 IR perimeter sensing.</li>
+        <li>Dual-core asynchronous <b>Wi-Fi Web Dashboard</b> for live telemetry and over-the-air PID tuning.</li>
       </ul>
       <p align="center">
-        <code>Siemens PLC</code> • <code>WinCC HMI</code> • <code>Factory I/O</code> • <code>Ladder Logic</code>
+        <code>ESP32</code> • <code>FreeRTOS</code> • <code>PID Control</code> • <code>C++</code> • <code>WebSockets</code>
       </p>
     </td>
     <td width="50%" valign="top">
