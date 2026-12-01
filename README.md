@@ -2,7 +2,7 @@
 
 # Hi there, I'm Azizi Yahya 👋
 
-### Industrial Electronic Automation & Embedded Systems Developer
+### Industrial Electronic Automation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aziziyahya.github.io-0284c7?style=flat-square&logo=google-chrome&logoColor=white)](https://aziziyahya.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
@@ -22,10 +22,8 @@
 I am **Azizi Yahya**), an undergraduate pursuing a **Bachelor of Technology (B.Tech) in Industrial Electronic Automation** at **Universiti Malaysia Perlis (UniMAP)**, with a diploma background in **Information Technology (Digital Technology)**.
 
 - 🎓 **Education:** B.Tech in Industrial Electronic Automation (UniMAP) | Diploma in Information Technology
-- 🎯 **Current Focus:** Industrial PLC line integration (Siemens S7-1500 & Festo MPS), and desktop/web software development.
+- 🎯 **Current Focus:** Industrial PLC line integration (Siemens S7-1500 & Festo MPS).
 - 🛠️ **Hands-on Background:** Strong hardware troubleshooting, circuit assembly, and electronic repair capabilities, combined with collaborative teamwork and customer service experience.
-- 📍 **Location:** Kota Bharu, Kelantan, Malaysia
-- 💼 **Actively Seeking:** Internship and entry-level opportunities in Industrial Automation, Embedded Systems, and Software Development.
 
 ---
 
